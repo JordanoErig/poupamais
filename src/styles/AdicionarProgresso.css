@@ -1,0 +1,103 @@
+.add-progresso-container {
+  min-height: 100vh;
+  padding: 20px;
+  background: #f0f2f5;
+}
+
+.add-progresso-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  max-width: 420px;
+  margin: 30px auto;
+  margin-top: 60px;  
+}
+
+.add-progresso-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #333;
+}
+
+/* .meta-nome {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #444;
+} */
+
+.meta-info {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  text-align: center;
+  color: #666;
+}
+
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-size: 0.95rem;
+  color: #444;
+  font-weight: 500;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+.btn-salvar {
+  background: #4ebfa2;
+  border: none;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-salvar:hover {
+  background: #4ebfa2;
+}
+
+.btn-salvar:active {
+  transform: scale(0.97);
+}
+
+/* Estados desabilitados */
+input:disabled {
+  background: #eaeaea;
+  cursor: not-allowed;
+  border-color: #c8c8c8;
+  color: #888;
+}
+
+.btn-salvar:disabled {
+  background: #9bd6c9 !important;
+  cursor: not-allowed;
+  opacity: 0.7;
+  transform: none !important;
+}
+
+.btn-salvar:disabled:hover {
+  background: #9bd6c9 !important;
+}
